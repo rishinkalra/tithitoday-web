@@ -1,0 +1,99 @@
+@font-face{font-family:Anek;src:url(/fonts/Anek-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Anek;src:url(/fonts/Anek-600.woff2) format("woff2");font-weight:600;font-display:swap}
+
+:root{
+  --night:#0C1030;--night2:#161B45;--dusk:#2B3A8C;--star:#ECEEFA;--star2:#A3A8CC;--marigold:#F5B940;
+  --paper:#F3F4F8;--card:#FFFFFF;--ink:#171B3A;--muted:#5B6080;--line:#DCDFEA;--band:#E3E7F6;--gold-text:#9A6400;
+  --good:#2C7A57;--avoid:#B5412F;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 Anek,"Noto Sans",system-ui,-apple-system,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--marigold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:600;line-height:1.15;margin:0;letter-spacing:-.01em}
+
+/* Hero: the evening sky, with tonight's Moon */
+.hero{color:var(--star);background:linear-gradient(180deg,var(--night) 0%,#141B52 55%,var(--dusk) 100%);padding-bottom:88px;position:relative;overflow:hidden}
+.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:20px}
+.brand img{border-radius:10px}
+.top nav a{color:var(--star2);text-decoration:none;margin-left:22px;font-size:16px}
+.top nav a:hover{color:var(--star)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding-top:40px}
+.hero h1{font-size:clamp(40px,6vw,68px)}
+.hero h1 em{font-style:normal;color:var(--marigold)}
+.lede{font-size:clamp(19px,2.2vw,22px);color:var(--star2);max-width:34em;margin:24px 0 32px}
+.store{display:inline-flex;align-items:center;gap:12px;background:var(--star);color:var(--night);text-decoration:none;border-radius:14px;padding:12px 22px 12px 18px;font-weight:600;font-size:17px;line-height:1.2}
+.store svg{width:24px;height:28px}
+.store small{display:block;font-weight:400;font-size:12px;opacity:.75}
+.store:hover{background:#fff}
+.also{margin:16px 0 0;font-size:15px;color:var(--star2)}
+.moon-col{text-align:center}
+.moon{width:min(210px,56vw);aspect-ratio:1;margin:0 auto;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(236,238,250,.14),0 0 90px rgba(245,185,64,.10);position:relative}
+.moon img{width:100%;height:100%;opacity:0;transition:opacity .6s ease}
+.moon img.in{opacity:1}
+.moon-cap{margin:18px auto 0;font-size:15px;color:var(--star2);max-width:20em}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1px 1px at 12% 22%,#fff8,transparent),radial-gradient(1px 1px at 32% 12%,#fff6,transparent),radial-gradient(1.5px 1.5px at 58% 30%,#fff7,transparent),radial-gradient(1px 1px at 78% 8%,#fff8,transparent),radial-gradient(1px 1px at 88% 40%,#fff5,transparent),radial-gradient(1px 1px at 6% 60%,#fff5,transparent),radial-gradient(1px 1px at 45% 52%,#fff4,transparent)}
+.hero .wrap{position:relative}
+
+/* Feature rows */
+.feature{padding:96px 0;border-bottom:1px solid var(--line)}
+.feature .wrap{display:grid;grid-template-columns:1fr 340px;gap:72px;align-items:center}
+.feature.flip .wrap{grid-template-columns:340px 1fr}
+.feature.flip .phone{order:-1}
+.feature h2{font-size:clamp(30px,4vw,44px);max-width:16em}
+.feature p{color:var(--muted);max-width:32em;margin:20px 0 0}
+.feature .eg{margin-top:28px;background:#FFF1CC;color:#4A3500;border-radius:14px;padding:18px 22px;max-width:30em;font-size:17px}
+.phone img{border-radius:34px;box-shadow:0 0 0 8px #10142f,0 30px 60px -20px rgba(23,27,58,.45);width:100%}
+.phone figcaption{font-size:14px;color:var(--muted);margin-top:22px;text-align:center}
+
+/* Languages and traditions */
+.band{background:var(--night);color:var(--star);padding:88px 0}
+.band h2{font-size:clamp(28px,3.6vw,40px);max-width:20em}
+.langs{display:flex;flex-wrap:wrap;gap:12px 28px;margin:30px 0 8px;font-size:clamp(24px,3vw,32px);color:var(--marigold);padding:0;list-style:none}
+.band p{color:var(--star2);max-width:36em}
+.trads{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.trads div{background:var(--night2);border-radius:14px;padding:18px 20px}
+.trads b{display:block;font-weight:600}
+.trads span{color:var(--star2);font-size:15px}
+
+/* Promises */
+.promise{padding:88px 0}
+.promise h2{font-size:clamp(28px,3.6vw,40px)}
+.promise dl{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin:36px 0 0}
+.promise dt{font-weight:600;font-size:20px}
+.promise dd{margin:8px 0 0;color:var(--muted)}
+.method{margin-top:40px;font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:20px}
+
+/* Close */
+.close{background:linear-gradient(180deg,var(--dusk),var(--night));color:var(--star);text-align:center;padding:88px 0}
+.close h2{font-size:clamp(30px,4vw,44px)}
+.close p{color:var(--star2);margin:16px auto 28px;max-width:30em}
+footer{background:var(--night);color:var(--star2);font-size:15px;padding:28px 0 40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer nav a{margin-right:20px;text-decoration:none}
+footer a:hover{color:var(--star)}
+
+/* Plain pages: privacy, support, 404 */
+.page{background:var(--paper)}
+.page .hero{padding-bottom:56px}
+.page .hero h1{font-size:clamp(34px,5vw,52px);padding-top:28px}
+.prose{max-width:42em;padding:56px 24px 88px;margin:0 auto}
+.prose h2{font-size:24px;margin:40px 0 8px}
+.prose p,.prose li{color:#2c3150}
+.prose .date{color:var(--muted);font-size:15px}
+
+@media (max-width:860px){
+  .hero-grid,.feature .wrap,.feature.flip .wrap{grid-template-columns:1fr;gap:44px}
+  .feature.flip .phone{order:0}
+  .phone{max-width:300px;margin:0 auto}
+  .trads{grid-template-columns:1fr 1fr}
+  .promise dl{grid-template-columns:1fr;gap:24px}
+  .moon-col{order:-1}
+  .moon{width:min(180px,50vw)}
+  .feature{padding:72px 0}
+}
+@media (prefers-reduced-motion:reduce){.moon img{transition:none}}
